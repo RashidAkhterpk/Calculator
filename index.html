@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<center>
+<div class="main">
+    <div class="box">
+        <h1 style="font-family: PlayfairDisplay; text-align: center; font-size: 25px;">My Calculator App</h1>
+    <div>
+    <div>
+        <input type="text" id="inputresult" class="result">
+    </div>
+    <div>
+        <button class="btn" onclick="getvalue('%')">%</button>
+       <button class="btn" onclick="ClearAll()">CE</button>        
+        <button class="btn" onclick="ClearAll()">C</button>
+        <button class="btn" onclick="clrdata()">Del</button>
+   
+    </div>
+    <div>
+        <button class="btn" onclick="exp()">1/x</button>
+        <button class="btn" onclick="sqval()">x<sup><small>2</small></sup></button>
+        <button class="btn" onclick="sqrroot()"><sup>2</sup>√x</button>
+        <button class="btn" onclick="getvalue('/')">/</button>      
+    </div>
+    <div>
+        <button class="btn" onclick="getvalue(7)">7</button>
+        <button class="btn" onclick="getvalue(8)">8</button>
+        <button class="btn" onclick="getvalue(9)">9</button>
+        <button class="btn" onclick="getvalue('*')">x</button>           
+
+    </div>
+    <div>
+        <button class="btn" onclick="getvalue(4)">4</button>
+        <button class="btn" onclick="getvalue(5)">5</button>
+        <button class="btn" onclick="getvalue(6)">6</button>
+        <button class="btn" onclick="getvalue('-')">-</button>
+    </div>    
+    <div>
+        <button class="btn" onclick="getvalue(1)">1</button>
+        <button class="btn" onclick="getvalue(2)">2</button>
+        <button class="btn" onclick="getvalue(3)">3</button>
+        <button class="btn" onclick="getvalue('+')">+</button>
+    </div> 
+    <div>
+        <button class="btn" onclick="sign()">+/-</button>
+        <button class="btn" onclick="getvalue(0)">0</button>
+        <button class="btn" onclick="getvalue('.')">.</button>
+        <button class="btn" onclick="equal()">=</button>
+    </div>     
+</div>
+</center>
+
+ <script src="app.js"></script>   
+</body>
+</html>
